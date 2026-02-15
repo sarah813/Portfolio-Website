@@ -4,6 +4,8 @@
   "version": "0.0.1",
   "scripts": {
     "mirror": "node scripts/mirror-portfolio.mjs",
+    "rename-media": "node scripts/rename-media-by-page.mjs",
+    "organize": "node scripts/reorganize-beginner-structure.mjs",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",

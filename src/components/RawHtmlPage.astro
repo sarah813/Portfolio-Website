@@ -1,0 +1,16 @@
+---
+interface Props {
+  file: string;
+}
+
+const { file } = Astro.props as Props;
+const htmlFiles = import.meta.glob('../html/pages/**/*.html', { as: 'raw', eager: true });
+const htmlKey = `../html/pages/${file}`;
+const html = htmlFiles[htmlKey];
+
+if (!html) {
+  throw new Error(`Missing HTML source file: ${file}`);
+}
+---
+
+<Fragment set:html={html} />
