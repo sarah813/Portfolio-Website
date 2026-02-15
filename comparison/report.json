@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-02-15T10:50:54.341Z",
+  "avgMismatchPercent": 0,
+  "routes": [
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/work/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/stella-water-cooker/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/velma-milk-frother/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/woodwave-shelf/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/additive-manufacturing/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    },
+    {
+      "route": "/drop-tray/",
+      "width": 1440,
+      "height": 2200,
+      "diffPixels": 0,
+      "mismatchPercent": 0
+    }
+  ]
+}
