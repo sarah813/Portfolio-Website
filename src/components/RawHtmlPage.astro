@@ -6,11 +6,28 @@ interface Props {
 const { file } = Astro.props as Props;
 const htmlFiles = import.meta.glob('../html/pages/**/*.html', { as: 'raw', eager: true });
 const htmlKey = `../html/pages/${file}`;
-const html = htmlFiles[htmlKey];
+const sourceHtml = htmlFiles[htmlKey];
 
-if (!html) {
+if (!sourceHtml) {
   throw new Error(`Missing HTML source file: ${file}`);
 }
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const html = base
+  ? sourceHtml
+      .replace(
+        /(\b(?:href|src|poster|data-src|content)=["'])\/(?!\/)/gi,
+        `$1${base}/`
+      )
+      .replace(
+        /(\b(?:srcset|data-srcset)=["'])([^"']*)/gi,
+        (_, start, value) => {
+          const rewritten = value.replace(/(^|,\s*)\/(?!\/)/g, `$1${base}/`);
+          return `${start}${rewritten}`;
+        }
+      )
+      .replace(/url\((["']?)\/(?!\/)/gi, `url($1${base}/`)
+  : sourceHtml;
 ---
 
 <Fragment set:html={html} />
